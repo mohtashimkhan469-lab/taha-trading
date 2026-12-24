@@ -1,0 +1,43 @@
+/* Taha invoice document: one A4 page at 96 dpi (794 x 1123 px) */
+.tinv{--n:#002359;--g:#dca60e;--ink:#1a1f2b;--mut:#5d6677;--line:#d9dee8;position:relative;width:794px;min-height:1123px;background:#fff;color:var(--ink);font:13px/1.5 Inter,Arial,sans-serif;display:flex;flex-direction:column;overflow:hidden;box-sizing:border-box;font-variant-numeric:tabular-nums;color-scheme:light}
+.tinv *{box-sizing:border-box}
+.tinv-head{display:block;width:100%;height:auto}
+.tinv-foot{display:block;width:100%;height:auto;margin-top:auto}
+.tinv-main{flex:1;display:flex;flex-direction:column;padding:6px 44px 8px}
+.tinv-top{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;margin-bottom:16px}
+.tinv h1{font:700 34px/1 'Libre Baskerville',Georgia,serif;color:var(--n);margin:4px 0 6px;letter-spacing:.5px;text-transform:uppercase}
+.tinv-ntn{margin:0;color:var(--mut);font-size:12px}
+.tinv-meta{border-collapse:collapse;font-size:13px}
+.tinv-meta th{text-align:left;font-weight:500;color:var(--mut);padding:3px 14px 3px 0;white-space:nowrap}
+.tinv-meta td{font-weight:700;padding:3px 0;text-align:right;white-space:nowrap}
+.tinv-parties{display:flex;gap:16px;margin-bottom:16px}
+.tinv-box{flex:1;border:1px solid var(--line);border-top:3px solid var(--n);border-radius:4px;padding:10px 14px;display:flex;flex-direction:column;gap:1px}
+.tinv-box b{font-size:15px;color:var(--n)}
+.tinv-box span{color:#333}
+.tinv h4{margin:0 0 6px;font:700 11px/1.2 Inter,Arial,sans-serif;color:var(--g);text-transform:uppercase;letter-spacing:.08em}
+.tinv dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:0}
+.tinv dt{color:var(--mut)}.tinv dd{margin:0;font-weight:600}
+.tinv-items{width:100%;border-collapse:collapse;margin-bottom:14px}
+.tinv-items th{background:var(--n);color:#fff;font-weight:600;font-size:12px;text-align:left;padding:8px 10px}
+.tinv-items td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.tinv-items tbody tr:nth-child(even) td{background:#f6f8fb}
+.tinv-n{text-align:right!important;white-space:nowrap}.tinv-c{text-align:center!important;width:34px}
+.tinv-empty{text-align:center;color:var(--mut);padding:18px!important}
+.tinv-sum{display:flex;gap:24px;align-items:flex-start;margin-bottom:18px}
+.tinv-words{flex:1}.tinv-words p{margin:0 0 10px;font-weight:600}
+.tinv-tot{border-collapse:collapse;min-width:290px}
+.tinv-tot th{text-align:left;font-weight:500;color:var(--mut);padding:5px 12px 5px 0}
+.tinv-tot td{text-align:right;font-weight:600;padding:5px 0;white-space:nowrap}
+.tinv-grand th,.tinv-grand td{border-top:2px solid var(--n);border-bottom:2px solid var(--n);font-size:16px;color:var(--n);font-weight:800;padding:8px 0}
+.tinv-grand th{padding-right:12px}
+.tinv-due td,.tinv-due th{color:#9a5b00;font-weight:700}
+.tinv-bottom{display:flex;gap:24px;align-items:flex-end;margin-top:auto}
+.tinv-bank{flex:1}.tinv-bank p{margin:0 0 8px;color:#333;font-size:12px}
+.tinv-bank dl{margin-bottom:10px}
+.tinv-sign{width:200px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.tinv-sign img{width:92px;height:auto;mix-blend-mode:multiply;margin-bottom:4px}
+.tinv-sign span{display:block;width:100%;border-top:1px solid #8a93a5;padding-top:5px;color:var(--mut);font-size:12px}
+.tinv-thanks{text-align:center;color:var(--mut);font-size:11px;margin:12px 0 0}
+.tinv-mark{position:absolute;top:47%;left:50%;transform:translate(-50%,-50%) rotate(-24deg);font:800 120px/1 Inter,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:rgba(0,35,89,.07);pointer-events:none;z-index:2;white-space:nowrap}
+.tinv-mark-cancelled{color:rgba(196,38,46,.12)}
+.tinv-mark-paid{color:rgba(31,138,76,.10)}
