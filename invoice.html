@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoice · Taha General Trading Corporation</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="View, download or print your invoice from Taha General Trading Corporation.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Invoice from Taha General Trading Corporation">
+<meta property="og:description" content="View, download or print your invoice.">
+<meta property="og:image" content="https://mohtashimkhan469-lab.github.io/taha-trading/taha/og.jpg">
+<link rel="icon" href="taha/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Libre+Baskerville:wght@700&display=swap">
+<link rel="stylesheet" href="taha/invoice.css">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#e6eaf1;font:15px/1.5 Inter,system-ui,sans-serif;color:#152033}
+.bar{position:sticky;top:0;z-index:5;background:#002359;color:#fff;box-shadow:0 2px 12px rgba(0,0,0,.18)}
+.bar .in{max-width:1000px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px}
+.who{display:flex;align-items:center;gap:10px;min-width:0}
+.who img{width:36px;height:36px;border-radius:8px;background:#fff;flex:none}
+.who span{font:700 15px/1.2 'Libre Baskerville',Georgia,serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.acts{display:flex;gap:8px;flex:none}
+.acts button,.acts a{min-height:42px;padding:0 14px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font:600 14px Inter,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:7px;text-decoration:none;white-space:nowrap}
+.acts .pri{background:#f2c230;border-color:#f2c230;color:#1d1600}
+.acts svg{width:18px;height:18px;flex:none}
+.acts button:focus-visible,.acts a:focus-visible{outline:3px solid #f2c230;outline-offset:2px}
+.stage{padding:20px 12px 48px;display:flex;justify-content:center}
+#box{overflow:hidden;box-shadow:0 10px 40px rgba(0,20,60,.18);border-radius:4px;background:#fff}
+#fit{transform-origin:top left;width:794px}
+.msg{max-width:520px;margin:60px auto;text-align:center;color:#5d6677;padding:0 20px}
+.msg h2{font:700 22px 'Libre Baskerville',Georgia,serif;color:#002359}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#152033;color:#fff;padding:12px 18px;border-radius:12px;font-weight:600;z-index:9;max-width:calc(100% - 32px)}
+#toast[hidden]{display:none}
+@media(max-width:620px){.who span{display:none}.acts .lbl{display:none}.acts button,.acts a{padding:0 12px}}
+@media print{
+ .bar,#toast,.msg{display:none!important}
+ body{background:#fff}
+ .stage{padding:0;display:block}
+ #box{box-shadow:none;width:auto!important;height:auto!important;overflow:visible}
+ #fit{transform:none!important;width:auto}
+ .tinv{width:210mm;min-height:296mm}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ @page{size:A4;margin:0}
+}
+</style>
+</head>
+<body>
+<header class="bar"><div class="in">
+<div class="who"><img src="taha/logo.png" alt=""><span>Taha General Trading Corporation</span></div>
+<div class="acts" id="acts" hidden>
+<button type="button" class="pri" id="pdfBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg><span class="lbl">Download PDF</span></button>
+<a id="waBtn" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3a.5.5 0 000-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.3 2.2 2.2 0 00.2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg><span class="lbl">WhatsApp</span></a>
+<button type="button" id="printBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v7H6z"/></svg><span class="lbl">Print</span></button>
+</div>
+</div></header>
+<main class="stage"><div id="box"><div id="fit"></div></div></main>
+<div class="msg" id="msg"><h2>Opening your invoice…</h2></div>
+<div id="toast" hidden role="status"></div>
+<script src="taha/config.js"></script>
+<script src="taha/vendor/supabase.min.js"></script>
+<script src="taha/invoice.js"></script>
+<script>
+{
+const $ = q => document.querySelector(q);
+const T = window.TahaInvoice, cfg = window.TAHA_CONFIG;
+const params = new URLSearchParams(location.search), token = (params.get('t') || '').trim();
+let inv = null, tt;
+const toast = m => { const t = $('#toast'); t.textContent = m; t.hidden = false; clearTimeout(tt); tt = setTimeout(() => { t.hidden = true; }, 3500); };
+function fail(title, text) { $('#box').hidden = true; $('#msg').innerHTML = `<h2>${T.esc(title)}</h2><p>${T.esc(text)}</p>`; }
+function fit() {
+  const el = $('#fit').firstElementChild; if (!el) return;
+  const s = Math.min(1, (document.documentElement.clientWidth - 24) / 794);
+  $('#fit').style.transform = s < 1 ? `scale(${s})` : '';
+  $('#box').style.width = 794 * s + 'px'; $('#box').style.height = el.offsetHeight * s + 'px';
+}
+const imagesReady = el => Promise.all([...el.querySelectorAll('img')].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; })));
+async function pdf() {
+  const el = $('#fit .tinv'), b = $('#pdfBtn'); if (!el || b.disabled) return;
+  b.disabled = true; const old = b.querySelector('.lbl').textContent; b.querySelector('.lbl').textContent = 'Preparing…';
+  try {
+    if (document.fonts && document.fonts.ready) await document.fonts.ready;
+    await imagesReady(el);
+    await new Promise((res, rej) => { let n = 0; const iv = setInterval(() => { if (window.html2pdf) { clearInterval(iv); res(); } else if (++n > 150) { clearInterval(iv); rej(new Error('pdf library')); } }, 100); });
+    await html2pdf().set({
+      margin: 0, filename: `Invoice ${inv.number} - Taha General Trading.pdf`,
+      image: { type: 'jpeg', quality: 0.96 },
+      html2canvas: { scale: 2, useCORS: true, backgroundColor: '#ffffff', scrollX: 0, scrollY: 0 },
+      jsPDF: { unit: 'px', format: [794, 1123], orientation: 'portrait', hotfixes: ['px_scaling'] },
+      pagebreak: { mode: ['css', 'legacy'] }
+    }).from(el).save();
+    toast('PDF downloaded');
+  } catch (e) { toast('Could not make the PDF here. Use Print and choose Save as PDF.'); }
+  b.disabled = false; b.querySelector('.lbl').textContent = old;
+}
+async function load() {
+  if (!/^[a-f0-9]{32,}$/i.test(token)) return fail('This invoice link is not complete', 'Please open the full link you received, or ask Taha General Trading Corporation to send it again.');
+  try {
+    const sb = supabase.createClient(cfg.url, cfg.key, { auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false } });
+    const { data, error } = await sb.rpc('taha_public_invoice', { p_token: token });
+    if (error) throw error;
+    if (!data) return fail('Invoice not found', 'This link no longer works. Please ask Taha General Trading Corporation for a new one.');
+    inv = data;
+  } catch (e) { return fail('Could not open the invoice', 'Please check your internet connection and try again.'); }
+  $('#msg').hidden = true;
+  $('#fit').innerHTML = T.render(inv, inv.company || {}, { base: '' });
+  document.title = `Invoice ${inv.number} · Taha General Trading Corporation`;
+  const total = T.totals(inv.data).total, link = location.origin + location.pathname + '?t=' + token;
+  $('#waBtn').href = 'https://wa.me/?text=' + encodeURIComponent(`Invoice ${inv.number} from ${(inv.company && inv.company.name) || 'Taha General Trading Corporation'}\nAmount: ${T.money(total, inv.currency)}\nView or download: ${link}`);
+  $('#acts').hidden = false;
+  fit(); await imagesReady($('#fit')); fit();
+  if (params.get('pdf') === '1') pdf();
+  else if (params.get('print') === '1') setTimeout(() => window.print(), 500);
+}
+$('#pdfBtn').addEventListener('click', pdf);
+$('#printBtn').addEventListener('click', () => window.print());
+addEventListener('resize', fit);
+load();
+}
+</script>
+<script src="taha/vendor/html2pdf.bundle.min.js" defer></script>
+</body>
+</html>
