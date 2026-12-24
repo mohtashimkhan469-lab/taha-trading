@@ -64,7 +64,7 @@
     const terms = d.terms != null ? d.terms : company.terms;
     const mark = st === 'draft' ? 'Draft' : st === 'cancelled' ? 'Cancelled' : st === 'paid' ? 'Paid' : '';
     return `<div class="tinv tinv-${esc(st)}">
-<img class="tinv-head" src="${base}/taha/header.jpg" alt="${esc(company.name || 'Taha General Trading Corporation')}" crossorigin="anonymous">
+<img class="tinv-head" src="${base}taha/header.jpg" alt="${esc(company.name || 'Taha General Trading Corporation')}" crossorigin="anonymous">
 ${mark ? `<div class="tinv-mark tinv-mark-${esc(st)}">${mark}</div>` : ''}
 <div class="tinv-main">
  <div class="tinv-top">
@@ -84,11 +84,11 @@ ${mark ? `<div class="tinv-mark tinv-mark-${esc(st)}">${mark}</div>` : ''}
  </div>
  <div class="tinv-bottom">
   <div class="tinv-bank">${d.showBank !== false && bank.length ? `<h4>Bank details</h4><dl>${bank.map(r => `<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl>` : ''}${terms ? `<h4>Terms</h4><p>${nl(terms)}</p>` : ''}</div>
-  <div class="tinv-sign"><img src="${base}/taha/stamp.jpg" alt="" crossorigin="anonymous"><span>Authorised signature</span></div>
+  <div class="tinv-sign"><img src="${base}taha/stamp.jpg" alt="" crossorigin="anonymous"><span>Authorised signature</span></div>
  </div>
  <p class="tinv-thanks">Thank you for your business. This is a computer-generated invoice.</p>
 </div>
-<img class="tinv-foot" src="${base}/taha/footer.jpg" alt="" crossorigin="anonymous">
+<img class="tinv-foot" src="${base}taha/footer.jpg" alt="" crossorigin="anonymous">
 </div>`;
   }
   window.TahaInvoice = { render, totals, money, fmt, words, num, esc, fdate, CUR };
